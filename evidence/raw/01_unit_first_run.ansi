@@ -1,0 +1,50 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/Users/cypher/Downloads/6th sem answers/toolbox[39m
+
+ [31m❯[39m tests/unit/JsonFormatter.test.tsx [2m([22m[2m5 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 385[2mms[22m[39m
+   [31m❯[39m JsonFormatter [2m(5)[22m
+[31m     [31m×[31m TC-U26 formats the JSON literal null (edge case)[39m[32m 32[2mms[22m[39m
+ [31m❯[39m tests/unit/CaseConverter.test.tsx [2m([22m[2m8 tests[22m[2m | [22m[31m1 failed[39m[2m)[22m[33m 789[2mms[22m[39m
+   [31m❯[39m CaseConverter [2m(8)[22m
+[31m     [31m×[31m TC-U04 Title Case keeps apostrophe words correct (it's -> It's)[39m[32m 57[2mms[22m[39m
+
+[31m⎯⎯⎯⎯⎯⎯⎯[39m[1m[41m Failed Tests 2 [49m[22m[31m⎯⎯⎯⎯⎯⎯⎯[39m
+
+[41m[1m FAIL [22m[49m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U04 Title Case keeps apostrophe words correct (it's -> It's)
+[31m[1mAssertionError[22m: expected 'It\'S John\'S Book' to be 'It\'s John\'s Book' // Object.is equality[39m
+
+Expected: [32m"It'[7ms[27m John'[7ms[27m Book"[39m
+Received: [31m"It'[7mS[27m John'[7mS[27m Book"[39m
+
+[36m [2m❯[22m tests/unit/CaseConverter.test.tsx:[2m39:23[22m[39m
+    [90m 37|[39m     [35mawait[39m [34mtype[39m()[33m;[39m
+    [90m 38|[39m     await user.click(screen.getByRole("button", { name: "Title Case" }…
+    [90m 39|[39m     [34mexpect[39m(box[33m.[39mvalue)[33m.[39m[34mtoBe[39m([32m"It's John's Book"[39m)[33m;[39m
+    [90m   |[39m                       [31m^[39m
+    [90m 40|[39m   })[33m;[39m
+    [90m 41|[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯[22m[39m
+
+[41m[1m FAIL [22m[49m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U26 formats the JSON literal null (edge case)
+[31m[1mAssertionError[22m: expected '  null  ' to be 'null' // Object.is equality[39m
+
+Expected: [32m"null"[39m
+Received: [31m"[7m  [27mnull[7m  [27m"[39m
+
+[36m [2m❯[22m tests/unit/JsonFormatter.test.tsx:[2m38:28[22m[39m
+    [90m 36|[39m     fireEvent[33m.[39m[34mchange[39m([34meditor[39m()[33m,[39m { target[33m:[39m { value[33m:[39m [32m"  null  "[39m } })[33m;[39m
+    [90m 37|[39m     fireEvent[33m.[39m[34mclick[39m(screen[33m.[39m[34mgetByRole[39m([32m"button"[39m[33m,[39m { name[33m:[39m [36m/format/i[39m }))[33m;[39m
+    [90m 38|[39m     [34mexpect[39m([34meditor[39m()[33m.[39mvalue)[33m.[39m[34mtoBe[39m([32m"null"[39m)[33m;[39m
+    [90m   |[39m                            [31m^[39m
+    [90m 39|[39m   })[33m;[39m
+    [90m 40|[39m })[33m;[39m
+
+[31m[2m⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯[22m[39m
+
+
+[2m Test Files [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m7 passed[39m[22m[90m (9)[39m
+[2m      Tests [22m [1m[31m2 failed[39m[22m[2m | [22m[1m[32m40 passed[39m[22m[90m (42)[39m
+[2m   Start at [22m 18:31:43
+[2m   Duration [22m 3.09s[2m (environment 52%, setup 17%, tests 13%, import 11%, transform 6%, worker 1%)[22m
+
