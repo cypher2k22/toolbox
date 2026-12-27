@@ -1,0 +1,51 @@
+
+[1m[30m[46m RUN [49m[39m[22m [36mv5.1.2 [39m[90m/Users/cypher/Downloads/6th sem answers/toolbox[39m
+
+ [32m✓[39m tests/unit/authorized.test.ts[2m > [22mRoute protection (authorized callback)[2m > [22mTC-U36 blocks a guest from /dashboard[32m 2[2mms[22m[39m
+ [32m✓[39m tests/unit/authorized.test.ts[2m > [22mRoute protection (authorized callback)[2m > [22mTC-U37 allows a logged-in user on /dashboard[32m 0[2mms[22m[39m
+ [32m✓[39m tests/unit/authorized.test.ts[2m > [22mRoute protection (authorized callback)[2m > [22mTC-U38 redirects a logged-in user away from /login and /register[32m 1[2mms[22m[39m
+ [32m✓[39m tests/unit/authorized.test.ts[2m > [22mRoute protection (authorized callback)[2m > [22mTC-U39 tool pages are public[32m 0[2mms[22m[39m
+ [32m✓[39m tests/unit/tools.test.ts[2m > [22mTool catalogue (lib/tools.ts)[2m > [22mTC-U40 every tool has a unique id and href[32m 3[2mms[22m[39m
+ [32m✓[39m tests/unit/tools.test.ts[2m > [22mTool catalogue (lib/tools.ts)[2m > [22mTC-U41 every href has a matching page in app/tools[32m 1[2mms[22m[39m
+ [32m✓[39m tests/unit/tools.test.ts[2m > [22mTool catalogue (lib/tools.ts)[2m > [22mTC-U42 every tool has a valid category[32m 2[2mms[22m[39m
+ [32m✓[39m tests/unit/WordCounter.test.tsx[2m > [22mWordCounter[2m > [22mTC-U09 shows zero for every statistic when empty[32m 112[2mms[22m[39m
+ [32m✓[39m tests/unit/WordCounter.test.tsx[2m > [22mWordCounter[2m > [22mTC-U10 counts words ignoring extra spaces[32m 22[2mms[22m[39m
+ [32m✓[39m tests/unit/WordCounter.test.tsx[2m > [22mWordCounter[2m > [22mTC-U11 counts characters with and without spaces[32m 14[2mms[22m[39m
+ [32m✓[39m tests/unit/WordCounter.test.tsx[2m > [22mWordCounter[2m > [22mTC-U12 counts sentences and paragraphs[32m 12[2mms[22m[39m
+ [32m✓[39m tests/unit/WordCounter.test.tsx[2m > [22mWordCounter[2m > [22mTC-U13 reading time boundary: 238 words = 1 min, 239 words = 2 min[32m 39[2mms[22m[39m
+ [32m✓[39m tests/unit/RemoveDuplicates.test.tsx[2m > [22mRemoveDuplicates[2m > [22mTC-U27 keeps the first occurrence of each line in order[33m 327[2mms[22m[39m
+ [32m✓[39m tests/unit/RemoveDuplicates.test.tsx[2m > [22mRemoveDuplicates[2m > [22mTC-U28 ignore whitespace option (on by default / off)[32m 53[2mms[22m[39m
+ [32m✓[39m tests/unit/RemoveDuplicates.test.tsx[2m > [22mRemoveDuplicates[2m > [22mTC-U29 ignore case option[32m 45[2mms[22m[39m
+ [32m✓[39m tests/unit/UrlEncoder.test.tsx[2m > [22mUrlEncoder[2m > [22mTC-U19 encodes reserved characters[33m 353[2mms[22m[39m
+ [32m✓[39m tests/unit/UrlEncoder.test.tsx[2m > [22mUrlEncoder[2m > [22mTC-U20 decodes an encoded string[32m 71[2mms[22m[39m
+ [32m✓[39m tests/unit/UrlEncoder.test.tsx[2m > [22mUrlEncoder[2m > [22mTC-U21 shows an error for a malformed URL string[32m 38[2mms[22m[39m
+ [32m✓[39m tests/unit/Base64Encoder.test.tsx[2m > [22mBase64Encoder[2m > [22mTC-U14 encodes ASCII text to standard Base64[32m 256[2mms[22m[39m
+ [32m✓[39m tests/unit/Base64Encoder.test.tsx[2m > [22mBase64Encoder[2m > [22mTC-U15 encodes UTF-8 text (Tamil and emoji)[32m 19[2mms[22m[39m
+ [32m✓[39m tests/unit/Base64Encoder.test.tsx[2m > [22mBase64Encoder[2m > [22mTC-U16 decodes valid Base64 back to text[32m 49[2mms[22m[39m
+ [32m✓[39m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U22 formats JSON with 2-space indent[33m 307[2mms[22m[39m
+ [32m✓[39m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U23 formats JSON with 4-space indent[32m 45[2mms[22m[39m
+ [32m✓[39m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U24 minifies JSON[32m 18[2mms[22m[39m
+ [32m✓[39m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U25 leaves invalid JSON unchanged and shows Invalid JSON[32m 23[2mms[22m[39m
+ [32m✓[39m tests/unit/JsonFormatter.test.tsx[2m > [22mJsonFormatter[2m > [22mTC-U26 formats the JSON literal null (edge case)[32m 26[2mms[22m[39m
+ [32m✓[39m tests/unit/Base64Encoder.test.tsx[2m > [22mBase64Encoder[2m > [22mTC-U17 shows an error for invalid Base64[32m 35[2mms[22m[39m
+ [32m✓[39m tests/unit/Base64Encoder.test.tsx[2m > [22mBase64Encoder[2m > [22mTC-U18 produces no output for blank input[32m 17[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U01 converts text to UPPERCASE[33m 328[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U02 converts text to lowercase[32m 93[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U03 converts text to Title Case[32m 75[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U30 saves a valid user with a bcrypt hash, never the plain password[32m 227[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U04 Title Case keeps apostrophe words correct (it's -> It's)[32m 56[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U05 Sentence case capitalises after . ! ?[32m 84[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U06 tOGGLE cASE swaps the case of every letter[32m 43[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U07 live counter shows characters and words[32m 38[2mms[22m[39m
+ [32m✓[39m tests/unit/CaseConverter.test.tsx[2m > [22mCaseConverter[2m > [22mTC-U08 Clear button empties the editor[32m 39[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U31 rejects an invalid email[32m 1[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U32 password boundary: 5 chars rejected, 6 chars accepted[32m 105[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U33 rejects a 1-character name[32m 0[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U34 rejects an email that is already registered[32m 0[2mms[22m[39m
+ [32m✓[39m tests/unit/registerUser.test.ts[2m > [22mregisterUser (server action, DB stubbed)[2m > [22mTC-U35 returns a friendly error when the database is down[32m 0[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m9 passed[39m[22m[90m (9)[39m
+[2m      Tests [22m [1m[32m42 passed[39m[22m[90m (42)[39m
+[2m   Start at [22m 18:35:03
+[2m   Duration [22m 3.45s[2m (environment 59%, setup 15%, tests 12%, import 10%, transform 2%, worker 1%)[22m
+

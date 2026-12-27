@@ -1,0 +1,28 @@
+
+[2mRunning [22m23[2m tests using [22m1[2m worker[22m
+
+  [32m✓[39m  [2m 1 [22mtests/e2e/functional.spec.ts:31:3 › Functional testing › FT-001 home page cards open the correct tool pages[2m (3.4s)[22m
+  [32m✓[39m  [2m 2 [22mtests/e2e/functional.spec.ts:39:3 › Functional testing › FT-002 merge a 2-page and a 3-page PDF into 5 pages[2m (1.2s)[22m
+  [32m✓[39m  [2m 3 [22mtests/e2e/functional.spec.ts:51:3 › Functional testing › FT-003 merge button is disabled with only 1 file[2m (170ms)[22m
+  [32m✓[39m  [2m 4 [22mtests/e2e/functional.spec.ts:58:3 › Functional testing › FT-004 a .txt file is rejected by Merge PDF[2m (168ms)[22m
+  [32m✓[39m  [2m 5 [22mtests/e2e/functional.spec.ts:66:3 › Functional testing › FT-005 split range "1-3, 5" gives 4 pages[2m (1.3s)[22m
+  [32m✓[39m  [2m 6 [22mtests/e2e/functional.spec.ts:69:3 › Functional testing › FT-006 split first page "1" gives 1 page[2m (1.3s)[22m
+  [32m✓[39m  [2m 7 [22mtests/e2e/functional.spec.ts:72:3 › Functional testing › FT-007 split last page "10" gives 1 page[2m (1.3s)[22m
+  [32m✓[39m  [2m 8 [22mtests/e2e/functional.spec.ts:75:3 › Functional testing › FT-008 split range "9-11" is clipped to 2 pages[2m (1.2s)[22m
+  [32m✓[39m  [2m 9 [22mtests/e2e/functional.spec.ts:78:3 › Functional testing › FT-009 split "0" and "11" show a validation alert[2m (316ms)[22m
+  [32m✓[39m  [2m10 [22mtests/e2e/functional.spec.ts:87:3 › Functional testing › FT-010 convert JPG to PNG[2m (1.2s)[22m
+  [32m✓[39m  [2m11 [22mtests/e2e/functional.spec.ts:99:3 › Functional testing › FT-011 JSON Formatter formats valid JSON[2m (188ms)[22m
+  [32m✓[39m  [2m12 [22mtests/e2e/functional.spec.ts:108:3 › Functional testing › FT-012 JSON Formatter marks invalid JSON[2m (150ms)[22m
+  [32m✓[39m  [2m13 [22mtests/e2e/functional.spec.ts:114:3 › Functional testing › FT-013 Word Counter live statistics[2m (149ms)[22m
+  [32m✓[39m  [2m14 [22mtests/e2e/functional.spec.ts:122:3 › Functional testing › FT-014 Base64 encode and swap back[2m (179ms)[22m
+  [32m✓[39m  [2m15 [22mtests/e2e/integration.spec.ts:26:3 › System integration – authentication › SIT-001 register with valid data stores a bcrypt hash[2m (528ms)[22m
+  [32m✓[39m  [2m16 [22mtests/e2e/integration.spec.ts:35:3 › System integration – authentication › SIT-002 register with an existing email is rejected[2m (263ms)[22m
+  [32m✓[39m  [2m17 [22mtests/e2e/integration.spec.ts:41:3 › System integration – authentication › SIT-003 mismatched confirm password never reaches the server[2m (265ms)[22m
+  [32m✓[39m  [2m18 [22mtests/e2e/integration.spec.ts:48:3 › System integration – authentication › SIT-004 login with a wrong password[2m (425ms)[22m
+  [32m✓[39m  [2m19 [22mtests/e2e/integration.spec.ts:54:3 › System integration – authentication › SIT-005 login with valid credentials opens the dashboard[2m (413ms)[22m
+  [32m✓[39m  [2m20 [22mtests/e2e/integration.spec.ts:62:3 › System integration – session and route protection › SIT-006 guest is redirected from /dashboard to /login[2m (164ms)[22m
+  [32m✓[39m  [2m21 [22mtests/e2e/integration.spec.ts:67:3 › System integration – session and route protection › SIT-007 logged-in user is redirected from /login to /dashboard[2m (503ms)[22m
+  [32m✓[39m  [2m22 [22mtests/e2e/integration.spec.ts:74:3 › System integration – session and route protection › SIT-008 logout returns home and protects /dashboard again[2m (534ms)[22m
+  [32m✓[39m  [2m23 [22mtests/e2e/integration.spec.ts:83:3 › System integration – session and route protection › SIT-009 header shows the user menu after login[2m (2.0s)[22m
+
+[32m  23 passed[39m[2m (19.3s)[22m

@@ -1,0 +1,58 @@
+
+> toolbox@0.1.0 build
+> next build
+
+▲ Next.js 16.3.6 (Turbopack)
+- Environments: .env.local
+⚠ Warning: Next.js ignored package-lock.json in /Users/cypher because it is outside the current Git repository (/Users/cypher/Downloads/6th sem answers/toolbox).
+ To use this directory, set `turbopack.root` in your Next.js config.
+
+✓ Running next.config.ts took 65ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 981ms
+  Running TypeScript ...
+  Finished TypeScript in 1746ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/27) ...
+  Generating static pages using 9 workers (6/27) 
+  Generating static pages using 9 workers (13/27) 
+Warning: Please use the `legacy` build in Node.js environments.
+  Generating static pages using 9 workers (20/27) 
+✓ Generating static pages using 9 workers (27/27) in 428ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/auth/[...nextauth]
+├ ○ /contact
+├ ƒ /dashboard
+├ ○ /login
+├ ○ /privacy
+├ ○ /register
+├ ○ /robots.txt
+├ ○ /sitemap.xml
+├ ○ /terms
+├ ○ /tools/base64
+├ ○ /tools/case-converter
+├ ○ /tools/compress-pdf
+├ ○ /tools/image-compressor
+├ ○ /tools/image-resizer
+├ ○ /tools/image-to-pdf
+├ ○ /tools/jpg-to-png
+├ ○ /tools/json-formatter
+├ ○ /tools/merge-pdf
+├ ○ /tools/pdf-to-jpg
+├ ○ /tools/remove-duplicates
+├ ○ /tools/split-pdf
+├ ○ /tools/url-encoder
+└ ○ /tools/word-counter
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

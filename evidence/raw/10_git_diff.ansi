@@ -1,0 +1,63 @@
+[1mdiff --git a/components/tools/CaseConverter.tsx b/components/tools/CaseConverter.tsx[m
+[1mindex b787e93..2c6509f 100644[m
+[1m--- a/components/tools/CaseConverter.tsx[m
+[1m+++ b/components/tools/CaseConverter.tsx[m
+[36m@@ -28,7 +28,8 @@[m [mexport function CaseConverter() {[m
+ [m
+   const toTitleCase = () => {[m
+     setText([m
+[31m-      text.toLowerCase().replace(/\b\w/g, c => c.toUpperCase())[m
+[32m+[m[32m      // DEF-01: \b\w treated the apostrophe as a word boundary ("It'S")[m
+[32m+[m[32m      text.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase())[m
+     );[m
+   };[m
+ [m
+[1mdiff --git a/components/tools/JsonFormatter.tsx b/components/tools/JsonFormatter.tsx[m
+[1mindex 127ceb1..1e05539 100644[m
+[1m--- a/components/tools/JsonFormatter.tsx[m
+[1m+++ b/components/tools/JsonFormatter.tsx[m
+[36m@@ -20,33 +20,34 @@[m [mexport function JsonFormatter() {[m
+     }[m
+   };[m
+ [m
+[31m-  const validateAndParse = (input: string): unknown | null => {[m
+[32m+[m[32m  // DEF-02: null was used to mean "failed", but JSON.parse("null") is also null[m
+[32m+[m[32m  const validateAndParse = (input: string): { ok: true; value: unknown } | { ok: false } => {[m
+     if (!input.trim()) {[m
+       setError(null);[m
+[31m-      return null;[m
+[32m+[m[32m      return { ok: false };[m
+     }[m
+[31m-    [m
+[32m+[m
+     try {[m
+[31m-      const parsed = JSON.parse(input);[m
+[32m+[m[32m      const value = JSON.parse(input);[m
+       setError(null);[m
+[31m-      return parsed;[m
+[32m+[m[32m      return { ok: true, value };[m
+     } catch (e) {[m
+       setError(e instanceof Error ? e.message : "Invalid JSON");[m
+[31m-      return null;[m
+[32m+[m[32m      return { ok: false };[m
+     }[m
+   };[m
+ [m
+   const handleFormat = () => {[m
+     const parsed = validateAndParse(text);[m
+[31m-    if (parsed !== null) {[m
+[31m-      setText(JSON.stringify(parsed, null, indent));[m
+[32m+[m[32m    if (parsed.ok) {[m
+[32m+[m[32m      setText(JSON.stringify(parsed.value, null, indent));[m
+     }[m
+   };[m
+ [m
+   const handleMinify = () => {[m
+     const parsed = validateAndParse(text);[m
+[31m-    if (parsed !== null) {[m
+[31m-      setText(JSON.stringify(parsed));[m
+[32m+[m[32m    if (parsed.ok) {[m
+[32m+[m[32m      setText(JSON.stringify(parsed.value));[m
+     }[m
+   };[m
+ [m

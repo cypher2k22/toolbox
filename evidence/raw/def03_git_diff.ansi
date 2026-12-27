@@ -1,0 +1,33 @@
+[1mdiff --git a/components/providers/AuthProvider.tsx b/components/providers/AuthProvider.tsx[m
+[1mindex bb80a62..66ac2c9 100644[m
+[1m--- a/components/providers/AuthProvider.tsx[m
+[1m+++ b/components/providers/AuthProvider.tsx[m
+[36m@@ -1,7 +1,26 @@[m
+ "use client";[m
+ [m
+[31m-import { SessionProvider } from "next-auth/react";[m
+[32m+[m[32mimport { useEffect } from "react";[m
+[32m+[m[32mimport { usePathname } from "next/navigation";[m
+[32m+[m[32mimport { SessionProvider, useSession } from "next-auth/react";[m
+[32m+[m
+[32m+[m[32m// DEF-03: login/logout run as server actions, so the client session cache[m
+[32m+[m[32m// was never refreshed and the header kept showing "Log In" until a reload.[m
+[32m+[m[32mfunction SessionSync() {[m
+[32m+[m[32m  const pathname = usePathname();[m
+[32m+[m[32m  const { update } = useSession();[m
+[32m+[m[32m  useEffect(() => {[m
+[32m+[m[32m    update();[m
+[32m+[m[32m    // eslint-disable-next-line react-hooks/exhaustive-deps[m
+[32m+[m[32m  }, [pathname]);[m
+[32m+[m[32m  return null;[m
+[32m+[m[32m}[m
+ [m
+ export function AuthProvider({ children }: { children: React.ReactNode }) {[m
+[31m-  return <SessionProvider>{children}</SessionProvider>;[m
+[32m+[m[32m  return ([m
+[32m+[m[32m    <SessionProvider>[m
+[32m+[m[32m      <SessionSync />[m
+[32m+[m[32m      {children}[m
+[32m+[m[32m    </SessionProvider>[m
+[32m+[m[32m  );[m
+ }[m
