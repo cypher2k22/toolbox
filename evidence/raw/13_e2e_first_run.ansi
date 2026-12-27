@@ -1,0 +1,58 @@
+
+[2mRunning [22m23[2m tests using [22m1[2m worker[22m
+
+  [32m✓[39m  [2m 1 [22mtests/e2e/functional.spec.ts:31:3 › Functional testing › FT-001 home page cards open the correct tool pages[2m (3.5s)[22m
+  [32m✓[39m  [2m 2 [22mtests/e2e/functional.spec.ts:39:3 › Functional testing › FT-002 merge a 2-page and a 3-page PDF into 5 pages[2m (1.3s)[22m
+  [32m✓[39m  [2m 3 [22mtests/e2e/functional.spec.ts:51:3 › Functional testing › FT-003 merge button is disabled with only 1 file[2m (187ms)[22m
+  [32m✓[39m  [2m 4 [22mtests/e2e/functional.spec.ts:58:3 › Functional testing › FT-004 a .txt file is rejected by Merge PDF[2m (171ms)[22m
+  [32m✓[39m  [2m 5 [22mtests/e2e/functional.spec.ts:66:3 › Functional testing › FT-005 split range "1-3, 5" gives 4 pages[2m (1.3s)[22m
+  [32m✓[39m  [2m 6 [22mtests/e2e/functional.spec.ts:69:3 › Functional testing › FT-006 split first page "1" gives 1 page[2m (1.3s)[22m
+  [32m✓[39m  [2m 7 [22mtests/e2e/functional.spec.ts:72:3 › Functional testing › FT-007 split last page "10" gives 1 page[2m (1.3s)[22m
+  [32m✓[39m  [2m 8 [22mtests/e2e/functional.spec.ts:75:3 › Functional testing › FT-008 split range "9-11" is clipped to 2 pages[2m (1.3s)[22m
+  [32m✓[39m  [2m 9 [22mtests/e2e/functional.spec.ts:78:3 › Functional testing › FT-009 split "0" and "11" show a validation alert[2m (335ms)[22m
+  [32m✓[39m  [2m10 [22mtests/e2e/functional.spec.ts:87:3 › Functional testing › FT-010 convert JPG to PNG[2m (1.2s)[22m
+  [32m✓[39m  [2m11 [22mtests/e2e/functional.spec.ts:99:3 › Functional testing › FT-011 JSON Formatter formats valid JSON[2m (215ms)[22m
+  [32m✓[39m  [2m12 [22mtests/e2e/functional.spec.ts:108:3 › Functional testing › FT-012 JSON Formatter marks invalid JSON[2m (162ms)[22m
+  [32m✓[39m  [2m13 [22mtests/e2e/functional.spec.ts:114:3 › Functional testing › FT-013 Word Counter live statistics[2m (153ms)[22m
+  [32m✓[39m  [2m14 [22mtests/e2e/functional.spec.ts:122:3 › Functional testing › FT-014 Base64 encode and swap back[2m (179ms)[22m
+  [32m✓[39m  [2m15 [22mtests/e2e/integration.spec.ts:26:3 › System integration – authentication › SIT-001 register with valid data stores a bcrypt hash[2m (542ms)[22m
+  [32m✓[39m  [2m16 [22mtests/e2e/integration.spec.ts:35:3 › System integration – authentication › SIT-002 register with an existing email is rejected[2m (273ms)[22m
+  [32m✓[39m  [2m17 [22mtests/e2e/integration.spec.ts:41:3 › System integration – authentication › SIT-003 mismatched confirm password never reaches the server[2m (265ms)[22m
+  [32m✓[39m  [2m18 [22mtests/e2e/integration.spec.ts:48:3 › System integration – authentication › SIT-004 login with a wrong password[2m (425ms)[22m
+  [32m✓[39m  [2m19 [22mtests/e2e/integration.spec.ts:54:3 › System integration – authentication › SIT-005 login with valid credentials opens the dashboard[2m (430ms)[22m
+  [32m✓[39m  [2m20 [22mtests/e2e/integration.spec.ts:62:3 › System integration – session and route protection › SIT-006 guest is redirected from /dashboard to /login[2m (142ms)[22m
+  [32m✓[39m  [2m21 [22mtests/e2e/integration.spec.ts:67:3 › System integration – session and route protection › SIT-007 logged-in user is redirected from /login to /dashboard[2m (509ms)[22m
+  [32m✓[39m  [2m22 [22mtests/e2e/integration.spec.ts:74:3 › System integration – session and route protection › SIT-008 logout returns home and protects /dashboard again[2m (526ms)[22m
+  [31m✘[39m  [2m23 [22m[31mtests/e2e/integration.spec.ts:83:3 › System integration – session and route protection › SIT-009 header shows the user menu after login[39m[2m (7.0s)[22m
+
+
+[31m  1) tests/e2e/integration.spec.ts:83:3 › System integration – session and route protection › SIT-009 header shows the user menu after login [39m
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('header').getByRole('button', { name: 'Kavin' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+    [2m  - Expect "toBeVisible" locator('header').getByRole('button', { name: 'Kavin' }) with timeout 5000ms[22m
+    [2m  - waiting for locator('header').getByRole('button', { name: 'Kavin' })[22m
+
+
+     [90m 88 |[39m     [36mawait[39m page[33m.[39mscreenshot({ path[33m:[39m [32m"evidence/raw/sit009_header.png"[39m })[33m;[39m
+     [90m 89 |[39m     [36mconst[39m header [33m=[39m page[33m.[39mlocator([32m"header"[39m)[33m;[39m
+    [31m[1m>[22m[39m[90m 90 |[39m     [36mawait[39m expect(header[33m.[39mgetByRole([32m"button"[39m[33m,[39m { name[33m:[39m [32m"Kavin"[39m }))[33m.[39mtoBeVisible({ timeout[33m:[39m [35m5000[39m })[33m;[39m
+     [90m    |[39m                                                                 [31m[1m^[22m[39m
+     [90m 91 |[39m     [36mawait[39m expect(header[33m.[39mgetByRole([32m"link"[39m[33m,[39m { name[33m:[39m [32m"Log In"[39m }))[33m.[39mtoHaveCount([35m0[39m)[33m;[39m
+     [90m 92 |[39m   })[33m;[39m
+     [90m 93 |[39m })[33m;[39m
+    [2m    at /Users/cypher/Downloads/6th sem answers/toolbox/tests/e2e/integration.spec.ts:90:65[22m
+
+[2m    Error Context: test-results/integration-System-integra-449d4-s-the-user-menu-after-login/error-context.md[22m
+
+[2m    Error Context: test-results/integration-System-integra-449d4-s-the-user-menu-after-login/error-context.md[22m
+
+[31m  1 failed[39m
+[31m    tests/e2e/integration.spec.ts:83:3 › System integration – session and route protection › SIT-009 header shows the user menu after login [39m
+[32m  22 passed[39m[2m (24.6s)[22m

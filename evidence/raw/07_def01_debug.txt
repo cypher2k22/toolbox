@@ -1,0 +1,9 @@
+[1] input                 : "it's john's book"
+[2] after toLowerCase()   : "it's john's book"
+    cause 1 (toLowerCase changes the apostrophe)? NO -> eliminated
+[3] /\b\w/g matches       : i@0  s@3  j@5  s@10  b@12
+    cause 2 (regex matches too much)? YES -> 's' after the apostrophe is a word boundary
+[4] buggy result          : "It'S John'S Book"
+    cause 3 (React state updated twice)? replace() alone already gives the wrong output -> eliminated
+[5] fixed /(^|\s)\S/g     : "It's John's Book" OK
+[6] regression check      : "The Quick Brown Fox" OK

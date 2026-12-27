@@ -1,0 +1,16 @@
+Symptom: status says 'Valid JSON' but Format does not change the text
+
+Step 1  setText() is only called when  parsed !== null
+Step 2  so for this input validateAndParse() must have returned null
+Step 3  run validateAndParse() on several VALID inputs:
+
+   {"a":1}   -> parsed = {"a":1}   formatted? yes
+   [1,2]     -> parsed = [1,2]     formatted? yes
+   "text"    -> parsed = "text"    formatted? yes
+   42        -> parsed = 42        formatted? yes
+   true      -> parsed = true      formatted? yes
+   false     -> parsed = false     formatted? yes
+   null      -> parsed = null      formatted? NO  <-- defect
+
+Root cause: JSON.parse('null') === null, which collides with the value used to mean 'failed'.
+Fix: return { ok: true, value } / { ok: false } so a valid null is distinguishable.
