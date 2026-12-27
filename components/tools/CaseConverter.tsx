@@ -28,7 +28,8 @@ export function CaseConverter() {
 
   const toTitleCase = () => {
     setText(
-      text.toLowerCase().replace(/\b\w/g, c => c.toUpperCase())
+      // DEF-01: \b\w treated the apostrophe as a word boundary ("It'S")
+      text.toLowerCase().replace(/(^|\s)\S/g, c => c.toUpperCase())
     );
   };
 

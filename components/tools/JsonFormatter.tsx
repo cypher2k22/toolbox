@@ -20,33 +20,34 @@ export function JsonFormatter() {
     }
   };
 
-  const validateAndParse = (input: string): unknown | null => {
+  // DEF-02: null was used to mean "failed", but JSON.parse("null") is also null
+  const validateAndParse = (input: string): { ok: true; value: unknown } | { ok: false } => {
     if (!input.trim()) {
       setError(null);
-      return null;
+      return { ok: false };
     }
-    
+
     try {
-      const parsed = JSON.parse(input);
+      const value = JSON.parse(input);
       setError(null);
-      return parsed;
+      return { ok: true, value };
     } catch (e) {
       setError(e instanceof Error ? e.message : "Invalid JSON");
-      return null;
+      return { ok: false };
     }
   };
 
   const handleFormat = () => {
     const parsed = validateAndParse(text);
-    if (parsed !== null) {
-      setText(JSON.stringify(parsed, null, indent));
+    if (parsed.ok) {
+      setText(JSON.stringify(parsed.value, null, indent));
     }
   };
 
   const handleMinify = () => {
     const parsed = validateAndParse(text);
-    if (parsed !== null) {
-      setText(JSON.stringify(parsed));
+    if (parsed.ok) {
+      setText(JSON.stringify(parsed.value));
     }
   };
 
